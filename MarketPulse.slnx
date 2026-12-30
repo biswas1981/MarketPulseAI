@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MarketPulse.Agents/MarketPulse.Agents.csproj" />
+    <Project Path="src/MarketPulse.Analytics/MarketPulse.Analytics.csproj" />
+    <Project Path="src/MarketPulse.API/MarketPulse.API.csproj" />
+    <Project Path="src/MarketPulse.Core/MarketPulse.Core.csproj" />
+    <Project Path="src/MarketPulse.Infrastructure/MarketPulse.Infrastructure.csproj" />
+    <Project Path="src/MarketPulse.MarketData/MarketPulse.MarketData.csproj" />
+    <Project Path="src/MarketPulse.Reporting/MarketPulse.Reporting.csproj" />
+    <Project Path="src/MarketPulse.VideoStudio/MarketPulse.VideoStudio.csproj" />
+    <Project Path="src/MarketPulse.YouTube/MarketPulse.YouTube.csproj" />
+  </Folder>
+  <Folder Name="/tests/integration/">
+    <Project Path="tests/integration/MarketPulse.IntegrationTests/MarketPulse.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tests/unit/">
+    <Project Path="tests/unit/MarketPulse.UnitTests/MarketPulse.UnitTests.csproj" />
+  </Folder>
+</Solution>

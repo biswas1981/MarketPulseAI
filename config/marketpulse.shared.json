@@ -1,0 +1,7 @@
+{
+  "MarketPulse": {
+    "ApplicationName": "MarketPulse AI",
+    "StorageRoot": "storage",
+    "PredictionEngineBaseUrl": "http://localhost:8090"
+  }
+}

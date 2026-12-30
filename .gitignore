@@ -1,0 +1,45 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+artifacts/
+TestResults/
+*.nupkg
+project.lock.json
+
+## Secrets
+.env
+.env.local
+appsettings.*.local.json
+secrets.json
+**/appsettings.Production.json
+
+## Node
+frontend/marketpulse-dashboard/node_modules/
+frontend/marketpulse-dashboard/dist/
+frontend/marketpulse-dashboard/.vite/
+
+## Python
+prediction-engine/.venv/
+prediction-engine/__pycache__/
+prediction-engine/**/__pycache__/
+prediction-engine/.pytest_cache/
+**/.pytest_cache/
+prediction-engine/*.egg-info/
+.python-version
+
+## Media and local storage
+storage/**
+!storage/**/
+!storage/**/.gitkeep
+logs/
+*.log
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
